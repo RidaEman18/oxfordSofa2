@@ -1,0 +1,422 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+    background-color: rgb(231, 226, 226);
+}
+.logoimage{
+  background-color: transparent;
+  background: transparent;
+  
+}
+.navbar-light .navbar-brand::before,
+.navbar-light .navbar-brand:hover{
+    color: black;
+}
+@media  screen and (min-width:992px) {
+  .dropdown:hover .dropdown-menu{
+  display: block;
+  margin-top: 0;
+}
+.dropdown .dropdown-menu{
+  display: none;
+}
+.dropdown:hover .dropdown-toggle::after{
+  border-top: 0;
+  border-bottom: .3em solid;
+}
+}
+@media  screen and (max-width:991px) {
+.dropdown-toggle.show::after{
+  border-top: 0;
+  border-bottom: .3em solid;
+}
+}
+/* heart */
+.fa-heart{
+  color: red;
+}
+/* searchbar */
+ .search-dropdown {
+      min-width: 280px;
+    }
+    .search-wrapper {
+      position: relative;
+    }
+
+    .search-wrapper input {
+      padding-right: 40px;
+    }
+
+    .search-wrapper .search-icon {
+      position: absolute;
+      top: 50%;
+      right: 12px;
+      transform: translateY(-50%);
+      color: #6c757d;
+      cursor: pointer;
+    }
+
+    @media (max-width: 576px) {
+      .search-dropdown {
+        width: 100%;
+      }
+    }
+
+/* ==carousel== */
+.custom-carousel {
+      height: 600px;
+    }
+
+    .custom-carousel .carousel-item {
+      height: 600px;
+      position: relative;
+    }
+
+    .custom-carousel .carousel-item img {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .carousel-caption-center {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      color: #fff;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 50px 70px;
+      border-radius: 10px;
+    }
+
+    .carousel-caption-center h2 {
+      font-size: 2rem;
+      font-weight: bold;
+    }
+
+    .carousel-caption-center p {
+      font-size: 1.1rem;
+    }
+
+    /* Responsive text */
+    @media (max-width: 768px) {
+      .carousel-caption-center h2 {
+        font-size: 1.5rem;
+      }
+
+      .carousel-caption-center p {
+        font-size: 1rem;
+      }
+    }
+    /* ==cart== */
+    .cart{
+        box-shadow: 0 0 20px rgb(20, 20, 20);
+    }
+    .cartimg{
+        box-shadow: 0 0 20px rgb(31, 29, 29);
+    }
+    .carttext{
+        justify-content: center;
+        align-items: center;
+        padding-top: 80px;
+    }
+
+
+    /* ====FAQs page==== */
+    .faq-header {
+            background: white;
+            color: black;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .faq-header h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .faq-header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        .faqmiandiv {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .faq-section {
+            margin-bottom: 40px;
+        }
+
+        .faq-section h2 {
+            margin-bottom: 20px;
+            color: black;
+            border-bottom: 2px solid black;
+            padding-bottom: 10px;
+        }
+
+        .faq-item {
+            background: #fff;
+            margin-bottom: 15px;
+            border-radius: 6px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+        }
+
+        .faq-question {
+            padding: 18px 20px;
+            cursor: pointer;
+            background: #ecf0f1;
+            font-weight: bold;
+            position: relative;
+        }
+
+        .faq-question::after {
+            content: "+";
+            position: absolute;
+            right: 20px;
+            font-size: 24px;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-question::after {
+            content: "−";
+        }
+
+        .faq-answer {
+            display: none;
+            padding: 20px;
+            background: #fff;
+            border-top: 1px solid #ddd;
+        }
+
+        .faq-answer p {
+            margin-bottom: 10px;
+        }
+
+        /* ====simple sofa page===== */
+
+        .row3{
+    margin-top: 100px;
+
+}
+
+.btn2{
+    width: 100%;
+    border-radius: 5px;
+    border: none;
+    letter-spacing: 2px;
+    font-weight: bold;
+    margin-top: 6px;
+    cursor: pointer;
+}
+.btn2:hover{
+    background-color: rgb(12, 11, 11);
+}
+.card{
+    box-shadow: 0px 2px 5px black;
+    width: 100%;
+    height: 400px;
+    transition: transform 0.5s;
+    cursor: pointer;
+}
+.card:hover{
+    transform: translateY(-10px);
+
+}
+.star{
+    font-size: 20px;
+}
+.checked{
+    color: rgba(255 ,196 ,0 );
+}
+.card-image-top{
+    width: 100%;
+    height: 200px;
+}
+/* ==Gallery page== */
+.gallerycart{
+   box-shadow: 0 0 10px rgb(20, 20, 20);
+transition: 0.5s;
+cursor: pointer;
+}
+.gallerycart:hover{
+transform: translateY(-10px);
+}
+/* service */
+ .serviceicon{
+                font-size: 50px;
+                margin-top: 10px;
+            }
+            .servicecard{
+                height: 200px;
+                box-shadow: 0 0 10px black;
+                transition: 0.5s;
+            }
+            .servicecard:hover{
+                transform: translateY(-10px);
+            }
+/* ==About page== */
+.aboutcart{
+     box-shadow: 0 0 10px rgb(20, 20, 20);
+   transition: 0.5s;
+}
+.aboutcart:hover{
+  transform: translateY(-10px);
+}
+.aboutcarttext p{
+  color: #eea70e;
+  cursor: pointer;
+
+}
+.aboutheading{
+  margin-top: 100px;
+}
+.aboutcarttext p:hover{
+  text-decoration: underline;
+}
+.countercart{
+  background-color: #eeba10;
+  border-radius: 5px;
+  cursor: pointer;
+  color: black;
+  height: 200px;
+  padding-top: 10px;
+  margin-top: 20px;
+  box-shadow: 0 0 10px black;
+  transition: 0.5s;
+}
+.countercart:hover{
+  transform: translateY(-10px);
+}
+.desc{
+  padding-top: 10px;
+}
+.desc h1{
+  line-height: 1.7;
+}
+/* ====contact page==== */
+.input-row{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.input-row .input-group{
+    flex-basis: 45%;
+}
+.contactinput{
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid black;
+    outline: none;
+    padding-bottom: 5px;
+}
+.contacttextarea{
+    width: 100%;
+    border: 1px solid black;
+    outline: none;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.contactlabel{
+    margin-bottom: 10px;
+    display: block;
+    color: black;
+}
+    /* ==footer== */
+    .footer{
+        background-color: rgb(199, 199, 189);
+    }
+   
+/* footerrating */
+    .rating-box{
+        position: relative;
+        margin-top: 20px;
+    }
+    .rating-box .stars{
+        display: flex;
+        align-items: center;
+        gap: 25px;
+    }
+    .stars i{
+        color: #e6e6e6;
+        font-size: 35px;
+        cursor:pointer;
+         transition: color 0.2 ease;
+    }
+    .stars i.active{
+        color: #ff9c1a;
+    }
+
+    .footersub-text a{
+          text-decoration: none;
+          color: black;
+    }
+    .footersub-text a:hover{
+      color: goldenrod;
+      text-decoration: underline black;
+    }
+    .footersub-text .fa-envelope:hover{
+      color: rgb(18, 77, 145);
+      font-size: 30px;
+    }
+    .footersub-text .fa-user:hover{
+      color: rgb(61, 92, 128);
+      font-size: 30px;
+    }
+    .footersub-text .fa-instagram:hover{
+      color: rgb(165, 61, 142);
+      font-size: 30px;
+    }
+    .footersub-text .fa-facebook:hover{
+      color: rgb(10, 42, 184);
+      font-size: 30px;
+    }
+    .footersub-text .fa-youtube:hover{
+      color: rgb(226, 12, 12);
+      font-size: 30px;
+    }
+    .linkish i{
+      padding-left: 8px;
+    }
+    .linkish i:hover{
+       font-size: 20px;
+    }
+    .linkishfox:hover{
+         color: #ff9c1a;
+    }
+    .linkishpin:hover{
+      color: red;
+    }
+    .linkishtwit:hover{
+      color: blue;
+    }
+    /* footerbottom */
+    .footerbottom{
+      justify-content: space-between;
+      align-items: center;
+      display: flex;
+      border-top: #6c757d 1px solid;
+    }
+    .paymenticon{
+      margin-top: 0px;
+    }
+    @media (max-width: 768px){
+      .footerbottom{
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+    .paymenticon img{
+      height: 25px;
+      margin: 0 8px;
+      object-fit: contain;
+      margin-left: 10px;
+      
+    }
+    

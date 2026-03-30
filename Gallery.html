@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>OXFORDsofa | Gallery</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+        <link rel="shortcut icon" href="images/logo image.png" type="image/x-icon">
+         <link rel="stylesheet" href="css/oxfordsofa.css">
+         <script src="js/oxfordsofa.js"></script>
+                 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+        <!-- Bootstrap CSS v5.2.1 -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+            crossorigin="anonymous"
+        />
+    </head>
+
+    <body>
+       <header>
+        <!-- navbar -->
+<nav class="navbar navbar-expand-xl navbar-light fixed-top" style="background-color: #e1e5e7;">
+  <div class="container">
+    <a class="navbar-brand fs-2 fst-italic" href="#"><span class="fw-bold" style="color: goldenrod;">OXFORD</span>Sofa</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarLight" aria-controls="navbarLight" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse show" id="navbarLight">
+      <ul class="navbar-nav me-auto mb-2 mb-xl-0 fs-5 ms-auto p-2 text-center">
+        <li class="nav-item me-3">
+          <a class="nav-link active" aria-current="page" href="home.html">Home</a>
+        </li>
+         <li class="nav-item dropdown">
+                            <a
+                                class="nav-link dropdown-toggle"
+                                href="simplesofa.html"
+                                id="dropdownId"
+                                data-bs-toggle="dropdown"
+                                aria-haspopup="true"
+                                aria-expanded="false"
+                                >Simple Sofa</a
+                            >
+                            <div
+                                class="dropdown-menu"
+                                aria-labelledby="dropdownId"
+                            >
+                                <a class="dropdown-item" href="simplesofa.html"
+                                    >Simple Sofa</a
+                                ><a class="dropdown-item" href="Ushapesofa.html"
+                                    >U Shape Sofa</a
+                                >
+                                <a class="dropdown-item" href="Lshapesofa.html"
+                                    >L Shape Sofas</a
+                                >
+                                 <a class="dropdown-item" href="singleseatersofa.html"
+                                    >Single Seater Sofas</a
+                                >
+                            
+                            </div>
+                        </li>
+         <li class="nav-item dropdown">
+                            <a
+                                class="nav-link dropdown-toggle"
+                                href="#"
+                                id="dropdownId"
+                                data-bs-toggle="dropdown"
+                                aria-haspopup="true"
+                                aria-expanded="false"
+                                >Luxury Sofa</a
+                            >
+                            <div
+                                class="dropdown-menu"
+                                aria-labelledby="dropdownId"
+                            >
+                            
+                                <a class="dropdown-item" href="homesofa.html"
+                                    >Home sofas</a
+                                >
+                                <a class="dropdown-item" href="officesofa.html"
+                                    >Office sofas</a
+                                >
+                                 
+                            </div>
+                        </li>
+        <li class="nav-item me-3">
+          <a class="nav-link " href="Gallery.html">Gallery</a>
+        </li>
+         <li class="nav-item me-3">
+          <a class="nav-link" href="service.html">Service</a>
+        </li>
+         <li class="nav-item me-3">
+          <a class="nav-link" href="contactus.html">Contact</a>
+        </li>
+        <li class="nav-item me-3">
+          <a class="nav-link" data-bs-toggle="modal" data-bs-target="#loginModal1" href="#">Register</a>
+        </li>
+      </ul>
+      <i class="fa fa-heart m-2"></i>
+      <!-- searchbar -->
+       <div class=" dropdown"></div>
+       <i class="fa fa-search" data-bs-toggle="dropdown"></i>
+    <!-- Dropdown -->
+    <div class="dropdown-menu dropdown-menu-end p-3 search-dropdown">
+      <form>
+        <div class="search-wrapper">
+          <input type="search" class="form-control" id="searchinp" placeholder="Search...">
+          <i class="fa fa-search search-icon"></i>
+        </div>
+      </form>
+    </div>
+
+  </div>                  
+    </div>         
+  </div>
+</nav>
+<!-- registermodal -->
+ <div class="modal fade" id="loginModal1" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Register Form</h5>
+            <div id="mainmessage1"></div>
+
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <form>
+            <!-- Username -->
+           <div class="mb-3">
+            <label class="form-label" >username</label>
+            <input type="text" id="username1" class="form-control" placeholder="Enter username">
+            <div id="usermessage1"></div>
+          </div>
+          <!-- Email -->
+          <div class="mb-3">
+            <label class="form-label" >Email</label>
+            <input type="email" id="myemail1" class="form-control" placeholder="Enter email">
+            <div id="emailmessage1"></div>
+          </div>
+
+          <!-- Password with Eye -->
+          <div class="mb-3 position-relative">
+            <label class="form-label">Password</label>
+            <input type="password" id="mypass1" class="form-control pe-5" placeholder="Enter password">
+
+            <i id="icon" class="fa fa-eye position-absolute top-50 end-0 translate-middle-y me-3 mt-3"
+               style="cursor:pointer"
+               onclick="showpass()"></i>
+            <div id="passmessage1"></div>
+
+          </div>
+  <p class=" mt-3">already have an account?<a data-bs-toggle="modal" data-bs-target="#loginModal"  class="text-decoration-none fw-bold">login here</a></p>
+          
+          <button type="button" onclick="register()" class="btn btn-warning w-100">register</button>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+ <!-- registermodalend -->
+<!-- loginmodal -->
+
+<!-- Modal -->
+<div class="modal fade" id="loginModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Login Form</h5>
+            <div id="mainmessage"></div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <form>
+
+          <!-- Email -->
+          <div class="mb-3">
+            <label class="form-label" >Email</label>
+            <input type="email" id="myemail" class="form-control" placeholder="Enter email">
+            <div id="emailmessage"></div>
+          </div>
+
+          <!-- Password with Eye -->
+          <div class="mb-3 position-relative">
+            <label class="form-label">Password</label>
+            <input type="password" id="mypass2" class="form-control pe-5" placeholder="Enter password">
+
+            <i id="icon1" class="fa fa-eye position-absolute top-50 end-0 translate-middle-y me-3 mt-3"
+               style="cursor:pointer"
+               onclick="showpass1()"></i>
+            <div id="passmessage"></div>
+
+          </div>           
+           <p class=" mt-3">Don't have an account?<a data-bs-toggle="modal" data-bs-target="#loginModal1"  class="text-decoration-none fw-bold">Register here</a></p>
+
+          <button type="button" onclick="login()" class="btn btn-warning w-100">Login</button>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>
+ <!-- loginmodalend -->
+
+</header>
+        <main>
+            <div class="container">
+                <div style="margin-top: 100px;" class="gallerytext text-center">
+                    <h1>Gallery</h1>
+                <h5>choose with your feelings</h5>
+                </div>
+                <div class="row">
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+                        <div class="gallerycart border border-dark mt-4 text-center rounded">
+                            <a href="simplesofa.html"><img src="images/simple sofa for gallery.jpg" width="100%" height="200px" class="rounded p-2" alt=""></a>
+                            
+                        </div>
+                    </div>
+                     <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+                        <div class="gallerycart border border-dark mt-4 text-center rounded">
+                            <a href="#"><img src="images/house sofa for gallery.jpg" width="100%" height="200px" class="rounded p-2" alt=""></a>
+                            
+                        </div>
+                    </div>
+                     <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+                        <div class="gallerycart border border-dark mt-4 text-center rounded">
+                            <a href="#"><img src="images/office sofa for gallery.jpg" width="100%" height="200px" class="rounded p-2" alt=""></a>
+                            
+                        </div>
+                    </div>
+                     <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+                        <div class="gallerycart border border-dark mt-4 text-center rounded">
+                            <a href="Lshapesofa.html"><img src="images/L shape sofa for gallery.jpg" width="100%" height="200px" class="rounded p-2" alt=""></a>
+                            
+                        </div>
+                    </div>
+                     <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+                        <div class="gallerycart border border-dark mt-4 text-center rounded">
+                            <a href="Ushapesofa.html"><img src="images/U shape sofa for gallery.jpg" width="100%" height="200px" class="rounded p-2" alt=""></a>
+                            
+                        </div>
+                    </div>
+                     <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+                        <div class="gallerycart border border-dark mt-4 text-center rounded">
+                            <a href="singleseatersofa.html"><img src="images/single sofa for gallery.jpg" width="100%" height="200px" class="rounded p-2" alt=""></a>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+       <!-- footer -->
+<footer class="footer">
+  <div class="container ">
+    <div class="row footerrow  mt-4">
+      <div class="col-12 col-sm-2 col-md-4 col-lg-3 mt-4">
+      <div class="m-2 p-2 text-center footertext  ">
+        <h5>Quick Links</h5>
+        <div class="row footersub-text">
+          <a href="home.html">Home</a>
+          <a href="contactus.html">Contact</a>
+          <a href="Gallery.html">Gallery</a>
+          <a href="simplesofa.html">Simple Sofas</a>
+          <a href="homesofa.html">Home Sofas</a>
+          <a href="officesofa.html">Office Sofas</a>
+          <a href="Ushapesofa.html">U Shape Sofas</a>
+          <a href="Lshapesofa.html">L Shape Sofas</a>
+          <a href="singleseatersofa.html">Single Seater Sofas</a>
+        </div>
+      </div>
+      </div>
+      <div class="col-12 col-sm-2 col-md-4 col-lg-3 mt-4">
+        <div class="m-2 p-2 text-center">
+        <h5>Customer Support</h5>
+        <div class="row footersub-text">
+          <a href="FAQs.html">FAQS</a>
+          <a href="about.html">About</a>
+          <a href="service.html">service</a>
+          <a href="">Delivery</a>
+          <a href="">Shipping Info</a>
+          <a href="">Return Policy</a>
+          <a href="">Terms & Condition</a>
+          <div class="my-4 linkish">
+          <i class="fa fa-pinterest linkishpin"></i>
+            <i class="fa fa-firefox linkishfox"></i>
+            <i class="fa fa-twitter linkishtwit"></i>
+          </div>
+        </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-2 col-md-4 col-lg-3 mt-4">
+        <div class="m-2 p-2 text-center">
+         <h5>Contact</h5>
+         <div class="row footersub-text">
+                <p><i class="fa fa-envelope"></i> <strong>Email:</strong><a href="" class="offemph">oxfsofa@gmail.com</a></p>
+                <p><i class="fa fa-user"></i> <strong>Phone:</strong><a href="" class="offemph"> +92 332-3462356</a></p>
+                <p><i class="fa fa-instagram"></i> <strong>Instagram:</strong> <a href="#">Visit Instagram</a></p>
+                <p><i class="fa fa-facebook"></i> <strong>Facebook:</strong> <a href="#">Visit Facebook</a></p>
+                <p><i class="fa fa-youtube"></i> <strong>YouTube:</strong> <a href="#">Visit YouTube</a></p> 
+         </div>
+        </div>
+        </div>
+        <div class="col-12 col-sm-2 col-md-4 col-lg-3 mt-4">
+          <div class="m-2 p-2 text-center">
+          <h5>Feedback</h5>
+          <p>Share your experiance</p>
+          <div class="textarea">
+            <div id="tamainmessage"></div>
+            <textarea class="border border-dark rounded" name="" col="10" placeholder="your message" id="footertextarea"></textarea>
+            <div id="textareamessage"></div>
+            <button class="btn btn-warning text-end mx-2" onclick="footerpostbutton()">post</button>
+          </div>
+          <div class="rating-box">
+            <h5>Rate Us</h5>
+             <div class="stars">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+        </div>
+          </div>
+          </div>
+          </div>
+    </div>
+
+    <div class=" footerbottom">
+     <div class="copy-right">
+      <p>2026 OXFORDsofa.All right reserved</p>
+     </div>
+     <div class="paymenticon">
+      <img src="images/visa.png" alt="">
+      <img src="images/americanexpress.png" alt="">
+      <img src="images/visa electron.png" alt="">
+      <img src="images/mastercard.png" alt="">
+      <img src="images/easy paisa.jfif" alt="">
+      <img src="images/paypal.png" alt="">
+     </div>
+     
+    </div>
+
+  </div>
+   
+</footer>
+        <!-- Bootstrap JavaScript Libraries -->
+        <script
+            src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+            crossorigin="anonymous"
+        ></script>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+            integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+            crossorigin="anonymous"
+        ></script>
+    </body>
+</html>

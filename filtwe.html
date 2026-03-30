@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>Title</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+
+        <!-- Bootstrap CSS v5.2.1 -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+            crossorigin="anonymous"
+        />
+    </head>
+
+    <body>
+       
+        <div class="container">
+            <button class="btn btn-secondary btnfilter" data-filter="all">l shape sofas</button>
+            <button class="btn btn-danger btnfilter" data-filter="mobile">u shape sofa</button>
+            <button class="btn btn-primary btnfilter" data-filter="books">single seater sof</button>
+            <button class="btn btn-info btnfilter" data-filter="pencil">home sofa</button>
+            <button class="btn btn-info btnfilter" data-filter="pencil">office sofas</button>
+            <button class="btn btn-info btnfilter" data-filter="pencil">simple sofa</button>
+
+            <select name="" id="pricefilter">
+                <option value="all">All</option>
+                <option value="25000-30000">25000-30000</option>
+                <option value="30000-60000">30000-60000</option>
+                <option value="60000-90000">60000-90000</option>
+
+            </select>
+
+            <div class="row">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3 product " data-price="56000" data-category="l shape sofas">
+                    <img src="images/2.1 l shaped.jpg" height="200px" width="100%" alt="">
+                    <p>l shape sofas</p>
+                    <p>56000</p>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3 product " data-price="78000" data-category="u shape sofa">
+                    <img src="industrious.jpg" height="200px" width="100%" alt="">
+                    <p>u shape sofas</p>
+                    <p>78000</p>
+
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3 product" data-price="40000" data-category="simple sofa">
+                    <img src="industrious.jpg" height="200px" width="100%" alt="">
+                    <p>simple sofas</p>
+                    <p>40000</p>
+
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3 product" data-price="60000" data-category="home sofa">
+                    <img src="industrious.jpg" height="200px" width="100%" alt="">
+                    <p>home sofas</p>
+                    <p>60000</p>
+
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3 product" data-price="90000" data-category="office sofa">
+                    <img src="industrious.jpg" height="200px" width="100%" alt="">
+                    <p>office sofas</p>
+                    <p>90000</p>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3 product" data-price="50000" data-category="singleseatersofa">
+                    <img src="industrious.jpg" height="200px" width="100%" alt="">
+                    <p>single seater</p>
+                    <p>50000</p>
+                </div>
+              
+
+            </div>
+
+        </div>
+
+
+
+        <script>
+                var button = document.querySelectorAll(".btnfilter")
+                var products = document.querySelectorAll(".product")
+                var pricefilter = document.getElementById("pricefilter")
+
+                let selectedCategory = "all"
+                let selectedPrice = "all"
+
+                function filter(){
+                        products.forEach(prod=>{
+                            var category = prod.getAttribute("data-category")
+                            var price = parseInt(prod.getAttribute("data-price"))
+
+                            var categoryMatch = (selectedCategory=="all" || category==selectedCategory)
+
+                            let priceMatch = true
+
+                            if(selectedPrice !=="all"){
+                                let range = selectedPrice.split("-")
+                                let min = parseInt(range[0])  //30000
+                                let max = parseInt(range[1])  //90000
+                                priceMatch = price>= min  && price<= max
+                            }
+
+                            if(categoryMatch && priceMatch){
+                                prod.style.display = "block"
+                            }
+                            else{
+                                 prod.style.display = "none"
+                            }
+                        })
+
+
+                }
+
+
+                button.forEach(btn=>{
+                    btn.addEventListener("click",function(){
+                        selectedCategory = this.getAttribute("data-filter")
+                        console.log(selectedCategory)
+                        filter()
+                    })
+
+                })
+             
+                pricefilter.addEventListener("change",function(){
+                     selectedPrice = this.value
+                    
+                    console.log(selectedPrice)
+                    filter()
+                })
+
+
+
+        </script>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+            crossorigin="anonymous"
+        ></script>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+            integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+            crossorigin="anonymous"
+        ></script>
+    </body>
+</html>
